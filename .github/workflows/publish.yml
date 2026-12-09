@@ -1,0 +1,26 @@
+name: publish-status
+on:
+  schedule: [{cron: "12 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: publish, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: collect checks and ops state
+        env:
+          OPS_TOKEN: ${{ secrets.OPS_TOKEN }}
+          OPS_REPO: coachzahidadil-mastermind/mastermind-ops
+          APP_KEY: sb_publishable_j4eacf86PVpf9CHcmPLXMg_LTQjW3fQ
+        run: bash scripts/collect.sh
+      - name: commit ops.json when it changed
+        run: |
+          git config user.name mastermind-status
+          git config user.email ops@users.noreply.github.com
+          if git diff --quiet -- ops.json; then echo "no change"; exit 0; fi
+          git add ops.json
+          git commit -qm "status $(date -u +%FT%TZ)"
+          git push -q
