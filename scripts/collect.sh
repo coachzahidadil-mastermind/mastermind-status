@@ -97,7 +97,7 @@ backup_runs = L('runs_backup.json')
 last_ok = None
 for r in (backup_runs or {}).get('workflow_runs') or []:
     if r.get('conclusion') == 'success' and r.get('event') in ('schedule', 'workflow_dispatch'):
-        last_ok = {'finished_at': r.get('updated_at'), 'run_id': r.get('id'), 'url': r.get('html_url')}
+        last_ok = {'finished_at': r.get('updated_at'), 'run_id': r.get('id'), 'url': r.get('html_url'), 'conclusion': 'success'}
         break
 
 restore = None
