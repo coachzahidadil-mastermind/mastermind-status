@@ -30,6 +30,7 @@ check book_fr  "https://mastermind-academy.pages.dev/fr/book/"
 check store_ar "https://mastermind-academy.pages.dev/ar/store/"
 check store_fr "https://mastermind-academy.pages.dev/fr/store/"
 check db_app   "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1" -H "apikey: $APP_KEY" -H "Authorization: Bearer $APP_KEY"
+check domain   "https://mastermindacademyglobal.com/"
 
 api() { curl -s -m 30 -H "Authorization: Bearer $OPS_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com$1"; }
 
