@@ -2,12 +2,12 @@
  "checks": {
   "admin": {
    "code": 200,
-   "ms": 162,
+   "ms": 196,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 200,
-   "ms": 192,
+   "ms": 163,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
@@ -17,46 +17,46 @@
   },
   "book_ar": {
    "code": 200,
-   "ms": 148,
+   "ms": 107,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 66,
+   "ms": 106,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 1301,
+   "ms": 756,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
    "code": 0,
-   "ms": 32,
+   "ms": 31,
    "url": "https://mastermindacademyglobal.com/"
   },
   "site_ar": {
    "code": 200,
-   "ms": 191,
+   "ms": 138,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 82,
+   "ms": 143,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 94,
+   "ms": 135,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 89,
+   "ms": 126,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-10T08:00:21Z",
+ "generated_at": "2026-12-10T10:11:56Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-10T07:52:23Z",
-   "run_id": 48499389372,
-   "started_at": "2026-12-10T07:52:13Z",
+   "finished_at": "2026-12-10T10:00:49Z",
+   "run_id": 48520476815,
+   "started_at": "2026-12-10T10:00:38Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48499389372"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48520476815"
   },
   "readable": true
  },
