@@ -2,32 +2,32 @@
  "checks": {
   "admin": {
    "code": 200,
-   "ms": 153,
+   "ms": 77,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 200,
-   "ms": 623,
+   "ms": 351,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 200,
-   "ms": 107,
+   "ms": 71,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 224,
+   "ms": 64,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 56,
+   "ms": 60,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 1244,
+   "ms": 1056,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
@@ -37,26 +37,26 @@
   },
   "site_ar": {
    "code": 200,
-   "ms": 86,
+   "ms": 77,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 64,
+   "ms": 68,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 71,
+   "ms": 72,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 73,
+   "ms": 64,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-11T09:55:37Z",
+ "generated_at": "2026-12-11T11:42:17Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-11T09:48:09Z",
-   "run_id": 48757505656,
-   "started_at": "2026-12-11T09:47:59Z",
+   "finished_at": "2026-12-11T11:31:02Z",
+   "run_id": 48773761311,
+   "started_at": "2026-12-11T11:30:49Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48757505656"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48773761311"
   },
   "readable": true
  },
