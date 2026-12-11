@@ -2,32 +2,32 @@
  "checks": {
   "admin": {
    "code": 200,
-   "ms": 153,
+   "ms": 120,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 200,
-   "ms": 247,
+   "ms": 193,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 200,
-   "ms": 160,
+   "ms": 123,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 131,
+   "ms": 204,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 217,
+   "ms": 184,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 1157,
+   "ms": 1266,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
@@ -37,26 +37,26 @@
   },
   "site_ar": {
    "code": 200,
-   "ms": 189,
+   "ms": 197,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 1250,
+   "ms": 135,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 144,
+   "ms": 193,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 331,
+   "ms": 176,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-11T15:43:58Z",
+ "generated_at": "2026-12-11T17:40:08Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-11T15:32:35Z",
-   "run_id": 48814679520,
-   "started_at": "2026-12-11T15:32:23Z",
+   "finished_at": "2026-12-11T17:23:09Z",
+   "run_id": 48835607308,
+   "started_at": "2026-12-11T17:22:58Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48814679520"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48835607308"
   },
   "readable": true
  },
