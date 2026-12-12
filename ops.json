@@ -2,61 +2,61 @@
  "checks": {
   "admin": {
    "code": 200,
-   "ms": 199,
+   "ms": 148,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 200,
-   "ms": 188,
+   "ms": 208,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 200,
-   "ms": 96,
+   "ms": 120,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 65,
+   "ms": 52,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 84,
+   "ms": 110,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 567,
+   "ms": 1065,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
    "code": 302,
-   "ms": 76,
+   "ms": 63,
    "url": "https://mastermindacademyglobal.com/"
   },
   "site_ar": {
    "code": 200,
-   "ms": 153,
+   "ms": 71,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 94,
+   "ms": 51,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 121,
+   "ms": 74,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 107,
+   "ms": 130,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-12T17:16:25Z",
+ "generated_at": "2026-12-12T19:18:25Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-12T17:02:53Z",
-   "run_id": 49001263292,
-   "started_at": "2026-12-12T17:02:43Z",
+   "finished_at": "2026-12-12T19:02:26Z",
+   "run_id": 49013627453,
+   "started_at": "2026-12-12T19:02:16Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49001263292"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49013627453"
   },
   "readable": true
  },
