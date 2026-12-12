@@ -2,37 +2,37 @@
  "checks": {
   "admin": {
    "code": 200,
-   "ms": 73,
+   "ms": 206,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 200,
-   "ms": 112,
+   "ms": 198,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 200,
-   "ms": 37,
+   "ms": 93,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 57,
+   "ms": 136,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 73,
+   "ms": 122,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 644,
+   "ms": 713,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
    "code": 302,
-   "ms": 93,
+   "ms": 98,
    "url": "https://mastermindacademyglobal.com/"
   },
   "site_ar": {
@@ -42,21 +42,21 @@
   },
   "site_fr": {
    "code": 200,
-   "ms": 65,
+   "ms": 75,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 70,
+   "ms": 125,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 75,
+   "ms": 141,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-12T13:26:00Z",
+ "generated_at": "2026-12-12T15:12:25Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-12T13:14:09Z",
-   "run_id": 48978486374,
-   "started_at": "2026-12-12T13:13:58Z",
+   "finished_at": "2026-12-12T15:00:08Z",
+   "run_id": 48988685040,
+   "started_at": "2026-12-12T14:59:55Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48978486374"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/48988685040"
   },
   "readable": true
  },
