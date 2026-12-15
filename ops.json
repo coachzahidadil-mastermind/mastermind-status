@@ -2,32 +2,32 @@
  "checks": {
   "admin": {
    "code": 301,
-   "ms": 38,
+   "ms": 24,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 301,
-   "ms": 36,
+   "ms": 24,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 301,
-   "ms": 43,
+   "ms": 26,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 86,
+   "ms": 77,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 88,
+   "ms": 85,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 1332,
+   "ms": 1683,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
@@ -37,26 +37,26 @@
   },
   "site_ar": {
    "code": 200,
-   "ms": 134,
+   "ms": 93,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 81,
+   "ms": 71,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 124,
+   "ms": 83,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 119,
+   "ms": 76,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-15T14:57:29Z",
+ "generated_at": "2026-12-15T16:46:01Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-15T13:32:12Z",
-   "run_id": 49551874092,
-   "started_at": "2026-12-15T13:32:01Z",
+   "finished_at": "2026-12-15T15:35:59Z",
+   "run_id": 49577933608,
+   "started_at": "2026-12-15T15:35:39Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49551874092"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49577933608"
   },
   "readable": true
  },
