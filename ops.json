@@ -2,42 +2,42 @@
  "checks": {
   "admin": {
    "code": 301,
-   "ms": 30,
+   "ms": 37,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 301,
-   "ms": 26,
+   "ms": 32,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 301,
-   "ms": 27,
+   "ms": 34,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 125,
+   "ms": 117,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 125,
+   "ms": 146,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 1144,
+   "ms": 1371,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
    "code": 302,
-   "ms": 61,
+   "ms": 65,
    "url": "https://mastermindacademyglobal.com/"
   },
   "site_ar": {
    "code": 200,
-   "ms": 144,
+   "ms": 101,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
@@ -47,16 +47,16 @@
   },
   "store_ar": {
    "code": 200,
-   "ms": 75,
+   "ms": 82,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 83,
+   "ms": 72,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2026-12-15T00:18:55Z",
+ "generated_at": "2026-12-15T02:52:39Z",
  "ops": {
   "backup": {
    "last_run": {
@@ -99,11 +99,11 @@
   },
   "monitor": {
    "conclusion": "success",
-   "finished_at": "2026-12-14T23:17:10Z",
-   "run_id": 49417700881,
-   "started_at": "2026-12-14T23:16:58Z",
+   "finished_at": "2026-12-15T01:29:44Z",
+   "run_id": 49438679625,
+   "started_at": "2026-12-15T01:29:33Z",
    "status": "completed",
-   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49417700881"
+   "url": "https://github.com/coachzahidadil-mastermind/mastermind-ops/actions/runs/49438679625"
   },
   "readable": true
  },
