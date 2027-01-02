@@ -2,61 +2,61 @@
  "checks": {
   "admin": {
    "code": 301,
-   "ms": 18,
+   "ms": 34,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/admin-panel.html"
   },
   "app": {
    "code": 301,
-   "ms": 17,
+   "ms": 50,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/"
   },
   "assess": {
    "code": 301,
-   "ms": 19,
+   "ms": 36,
    "url": "https://coachzahidadil-mastermind.github.io/mastermind-forms/app/assess/"
   },
   "book_ar": {
    "code": 200,
-   "ms": 55,
+   "ms": 185,
    "url": "https://mastermind-academy.pages.dev/ar/book/"
   },
   "book_fr": {
    "code": 200,
-   "ms": 60,
+   "ms": 187,
    "url": "https://mastermind-academy.pages.dev/fr/book/"
   },
   "db_app": {
    "code": 200,
-   "ms": 963,
+   "ms": 804,
    "url": "https://eerwbqkdhujuehwrbbbg.supabase.co/rest/v1/reels?select=id&limit=1"
   },
   "domain": {
    "code": 302,
-   "ms": 81,
+   "ms": 76,
    "url": "https://mastermindacademyglobal.com/"
   },
   "site_ar": {
    "code": 200,
-   "ms": 90,
+   "ms": 191,
    "url": "https://mastermind-academy.pages.dev/ar/"
   },
   "site_fr": {
    "code": 200,
-   "ms": 181,
+   "ms": 83,
    "url": "https://mastermind-academy.pages.dev/fr/"
   },
   "store_ar": {
    "code": 200,
-   "ms": 63,
+   "ms": 143,
    "url": "https://mastermind-academy.pages.dev/ar/store/"
   },
   "store_fr": {
    "code": 200,
-   "ms": 60,
+   "ms": 221,
    "url": "https://mastermind-academy.pages.dev/fr/store/"
   }
  },
- "generated_at": "2027-01-01T22:42:13Z",
+ "generated_at": "2027-01-02T03:25:58Z",
  "ops": {
   "backup": {
    "last_run": null,
